@@ -1,0 +1,25 @@
+{
+  "name": "agent-playground",
+  "version": "1.0.0",
+  "description": "Playground utilities for building simple agents and exercising them with a harness",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChengIC/agent-playground.git"
+  },
+  "keywords": [
+    "agent",
+    "playground",
+    "harness"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ChengIC/agent-playground/issues"
+  },
+  "homepage": "https://github.com/ChengIC/agent-playground#readme"
+}
